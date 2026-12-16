@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.liquidisland'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.liquidisland'
+        minSdk 31
+        targetSdk 36
+        versionCode 3
+        versionName '1.2'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies { compileOnly 'de.robv.android.xposed:api:82' }
