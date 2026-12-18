@@ -1,8 +1,10 @@
-plugins { id 'com.android.application' version '8.6.1' }
+plugins {
+    id 'com.android.application' version '9.1.1'
+}
 
 android {
     namespace 'com.liquidisland.two'
-    compileSdk 35
+    compileSdk 37
 
     defaultConfig {
         applicationId 'com.liquidisland.two'
